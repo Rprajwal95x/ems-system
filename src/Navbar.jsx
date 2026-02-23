@@ -15,9 +15,7 @@ export default function Navbar() {
     <div className="sticky-top">
       <nav className="navbar navbar-expand-lg navbar-dark custom-navbar ">
         <div className="container-fluid">
-          <a className="navbar-brand fw-bold fs-4 text-warning" href="#">
-            EMV
-          </a>
+          <Link to="/">Emv</Link>
 
           <button
             className="navbar-toggler"

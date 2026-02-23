@@ -43,11 +43,7 @@ export default function HomeNavbar() {
               </Link>
             </li>
 
-            <li className="nav-item">
-              <Link className="nav-link nav-hover" to="/services">
-                Services
-              </Link>
-            </li>
+           
 
             <li className="nav-item">
               <Link className="nav-link nav-hover" to="/login">

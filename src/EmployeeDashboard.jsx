@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import axios from "axios";
-import EmpNav from "./EmpNav";
+
 
 export default function EmployeeDashboard() {
 

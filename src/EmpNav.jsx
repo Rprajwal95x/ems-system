@@ -51,9 +51,7 @@ export default function EmpNav() {
               <Link className="nav-link nav-hover" to="/contact">Contact Us</Link>
             </li>
 
-            <li className="nav-item">
-              <Link className="nav-link nav-hover" to="/service">Service</Link>
-            </li>
+            
 
             <li className="nav-item">
               <Link className="nav-link nav-hover" to="/levave">Leave</Link>

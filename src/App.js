@@ -11,7 +11,7 @@ import Navbar from "./Navbar";
 import EmpNav from "./EmpNav";
 import HomeNavbar from "./HomeNavbar";
 
-import { BrowserRouter, Route, Routes, useLocation, Navigate } from "react-router-dom";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import Leaveapplication from "./Leaveapplication";
 import ViewLeaveStatus from "./ViewLeaveStatus";
