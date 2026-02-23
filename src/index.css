@@ -1,0 +1,235 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Page background */
+.about-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+/* Card dark theme */
+.about-card-dark {
+  background: linear-gradient(145deg, #0b1220, #020617);
+  color: #e2e8f0;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Fade animation */
+.about-animate {
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title gradient */
+.about-title {
+  font-weight: 700;
+  font-size: 32px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Paragraph text */
+.about-text {
+  color: #cbd5e1;
+  line-height: 1.8;
+  font-size: 15.5px;
+}
+
+/* Section headings */
+.about-section-title {
+  font-weight: 600;
+  color: #e2e8f0;
+  border-left: 4px solid #38bdf8;
+  padding-left: 12px;
+  margin-bottom: 12px;
+}
+
+/* Tech boxes dark */
+.tech-box-dark {
+  background: rgba(148, 163, 184, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  color: #e2e8f0;
+  transition: all 0.25s ease;
+}
+
+.tech-box-dark small {
+  color: #94a3b8;
+}
+
+.tech-box-dark:hover {
+  transform: translateY(-6px);
+  border-color: #38bdf8;
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.15);
+}
+
+/* Footer */
+.about-footer {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* Divider */
+.about-card-dark hr {
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+
+
+
+/* contact css */
+
+/* Page background */
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef3f9, #f8fbff);
+  padding: 50px 15px;
+}
+
+/* Card animation */
+.contact-card {
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title */
+.contact-title {
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* Section heading */
+.contact-heading {
+  font-weight: 600;
+  color: #1f2d3d;
+  border-left: 4px solid #0d6efd;
+  padding-left: 10px;
+}
+
+/* Info text */
+.contact-info p {
+  margin-bottom: 8px;
+  color: #5a6a7a;
+}
+
+/* Form inputs */
+.contact-form .form-control {
+  border-radius: 8px;
+  border: 1px solid #d9e2ef;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.contact-form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.15);
+}
+
+/* Button */
+.contact-btn {
+  background: linear-gradient(90deg, #0d6efd, #4b6cb7);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(13, 110, 253, 0.25);
+}
+
+
+
+
+/* Full page background */
+.admin-dashboard-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef3f9, #f8fbff);
+  padding: 40px 15px;
+}
+
+/* Welcome box */
+.admin-welcome-box {
+  background: linear-gradient(135deg, #0d6efd, #4b6cb7);
+  color: white;
+  padding: 50px 45px;
+  border-radius: 18px;
+  max-width: 650px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+  animation: fadeUp 0.9s ease;
+}
+
+/* Heading */
+.admin-heading {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Main text */
+.admin-text {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  opacity: 0.95;
+}
+
+/* Sub text */
+.admin-subtext {
+  font-size: 14px;
+  opacity: 0.85;
+  font-style: italic;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
